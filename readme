@@ -1,0 +1,25 @@
+# SWYNEX - Task 4 Complete Deployed Application
+Live Demo: [PASTE YOUR VERCEL LINK HERE]
+GitHub: https://github.com/Nethrah15/SWYNEX-Complete-Deployed-Application
+
+## What I Built
+ShopKart - Full E-Commerce Storefront
+
+## Features
+- Auth Simulation: Login with name, saved in localStorage
+- Interactive Catalog: Real products from FakeStoreAPI
+- Dynamic CRUD: Add / Edit / Delete your own products
+- Search, Category Filter, Price Sort (no reload)
+- Cart: Add, Total, Clear, persists after refresh
+- Responsive: Mobile-first Grid + Glassmorphism
+
+## How to Run
+1. Clone repo
+2. Open with Live Server
+3. Or open index.html
+
+## Tech Stack
+HTML, CSS, JavaScript (ES Modules), Fetch API, localStorage, FakeStoreAPI
+
+## Author
+Nethra Raju - Full Stack Developer Intern - SWYNEX Technologies
